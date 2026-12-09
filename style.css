@@ -1,0 +1,25 @@
+h1 {
+    color: rgb(244, 244, 248);
+    font-size: 32px;
+    background-color: rgb(87, 225, 87);
+    text-align: center;
+}
+
+p{
+    color:darkgray;
+    font-size: 18px;
+}
+
+h2{
+    color: green;
+}
+
+
+button{
+    background-color: rgb(118, 229, 118);
+    color:white;
+    border:none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 100px;
+}

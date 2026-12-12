@@ -1,0 +1,53 @@
+.sign-in{
+    width: 300px;
+    background-color: white;
+    border:3px solid lightgray;
+    border-radius: 12px;
+    box-shadow: 2px 2px 10px black;
+    padding: 25px;
+    margin: 200px
+}
+
+h1{
+    text-align: center;
+    padding: 10px;
+    margin: 2px auto;
+}
+
+p{
+     text-align: center;
+    padding: 1px;
+    margin:  5px;
+    color: gray;
+}
+
+#email{
+    border: 2px solid gray;
+    margin: 8px;
+    padding: 5px;
+    width: 280px;
+    border-radius: 5px;
+}
+
+#password{
+     border: 2px solid gray;
+    margin: 8px;
+    padding: 5px;
+    width: 280px;
+    border-radius: 5px;
+}
+
+#Remember-me{
+    color: gray;
+    padding : 5px;
+    margin: 5px;
+}
+
+button{
+    color: white;
+    background-color:rgb(14, 82, 173);
+    width: 280px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 6px;
+}

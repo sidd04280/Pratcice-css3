@@ -1,6 +1,6 @@
-/* #typo{
+/* /* #typo{
     border: 20px;
-    font-size: 10px;
+    /* font-size: 10px;
     font-weight: 400px;
 } */
 
@@ -42,4 +42,5 @@ button{
     border-radius: 10px;
     padding: 6px;
     margin: auto;
-}
+
+} 

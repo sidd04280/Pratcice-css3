@@ -4,6 +4,7 @@ body{
     margin: auto;
     background-color: lightskyblue;
     width: 350px;
+    justify-content: center;
 }
 
 div{
@@ -21,7 +22,7 @@ h1{
     font-weight: 100;
 }
 
-.email{
+#email{
     border: 2px solid red;
     border-radius: 15px;
     padding: 2%;
@@ -29,17 +30,15 @@ h1{
     width: 320px;
 }
 
-.password{
-     border: 2px solid red;
+#password{
+     border: 2px solid black;
     border-radius: 15px;
     padding: 2%;
     margin: 10px auto;
     width: 320px;
 }
 
-label{
-    color: rgb(0, 0, 0);
-}
+
 button{
     background-color: lightskyblue;
     color: white;

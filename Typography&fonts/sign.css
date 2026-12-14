@@ -20,22 +20,25 @@ div{
 h1{
     text-align: center;
     font-weight: 100;
+    text-shadow: 2px 2px 10px grey;
 }
 
 #email{
-    border: 2px solid lightslategrey;
+    border: 2px solid black;
     border-radius: 15px;
     padding: 2%;
     margin: 10px auto;
     width: 320px;
+    box-shadow: 2px 2px 10px grey;
 }
 
 #password{
-     border: 2px solid grey;
+     border: 2px solid black;
     border-radius: 15px;
     padding: 2%;
     margin: 10px auto;
     width: 320px;
+    box-shadow: 2px 2px 10px grey;
 }
 
 
@@ -47,4 +50,5 @@ button{
     padding: 2%;
     margin:  2% auto;
     border: 2px solid lightskyblue;
+    box-shadow: 2px 2px 10px grey;
 }

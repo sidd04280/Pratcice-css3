@@ -31,7 +31,7 @@ h1{
 }
 
 #password{
-     border: 2px solid black;
+     border: 2px solid grey;
     border-radius: 15px;
     padding: 2%;
     margin: 10px auto;

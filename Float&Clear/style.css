@@ -1,6 +1,39 @@
-.box{
+/* .box{
     border: 2px solid black;
     width: 100px;
     padding: 20px;
     float: left;
+} */
+
+/* .float{
+    display: flow-root;
+}
+img{
+    float: left;
+    width: 350px;
+    margin-right: 3%;
+}
+
+footer{
+    clear: both;
+    padding: 10px;
+} */
+
+
+
+.box1 {
+    position: relative;
+    z-index: 1;
+    border: 2px solid black;
+    width: 200px;
+    height: 100px;
+
+}
+
+.box2 {
+    position: relative;
+    z-index: 2;
+     border: 2px solid black;
+    width: 200px;
+    height: 100px;
 }
